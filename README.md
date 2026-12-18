@@ -11,6 +11,20 @@ CampusFix is a campus complaint and maintenance reporting application built with
 - Responsive premium dashboard for JNTUH-University
 - Interactive report submission, search, filters, notifications, and report details
 
+## Screenshots
+
+### Dashboard Overview
+
+![CampusFix dashboard overview](docs/screenshots/dashboard-overview.png)
+
+### Recent Reports
+
+![CampusFix recent reports](docs/screenshots/recent-reports.png)
+
+### Campus Updates
+
+![CampusFix campus updates](docs/screenshots/campus-updates.png)
+
 ## Project Structure
 
 ```text
@@ -31,6 +45,8 @@ CampusFix/
 |  |- server.js
 |  |- seed.js
 |  |- package.json
+|- docs/
+|  |- screenshots/
 |- .gitignore
 |- README.md
 ```
